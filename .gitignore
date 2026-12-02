@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+dist-check/
+.ruff_cache/
+.venv/
+venv/
+
+# Local credentials and Telegram sessions
+.env
+*.session
+*.session-journal
+login_qr.png
+
+# User data and generated reports
+exports/
+scan_*.json
+scan_*.csv
+scan_*.txt
+plan_*.json
+plan_*.txt
+leave_actions_*.jsonl
+manual_exclusions.txt
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
